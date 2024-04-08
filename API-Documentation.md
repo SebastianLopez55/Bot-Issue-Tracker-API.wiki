@@ -11,7 +11,7 @@ This section outlines the available endpoints within the Bot Issue Tracker API, 
   - Example:
     ```json
     {
-      "user_report": "The bot stopped moving near the main square."
+      "user_report": "I've noticed that the tracking information for my delivery bot isn't updating correctly in the app. The last update was over an hour ago, but I can see the bot moving outside my window. There might be a software issue with the location tracking feature."
     }
     ```
 - **Response**: JSON object representing the created ticket, including the ticket ID, problem description, type, and bot details.

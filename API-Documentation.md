@@ -18,16 +18,16 @@ This section outlines the available endpoints within the Bot Issue Tracker API, 
   - Example:
     ```json
     {
-      "ticket_id": "123456",
-      "problem_description": "The bot stopped moving near the main square.",
-      "problem_type": "Hardware",
-      "bot_id": "bot_001",
-      "bot_location": "lat: 37.7749, lon: -122.4194",
-      "bot_status": "stopped",
-      "bot_battery_level": 72.5,
-      "bot_software_version": "v1.2.3",
-      "bot_hardware_version": "v1.0",
-      "ticket_status": "OPEN"
+    "bot_battery_level": 98.8,
+    "bot_hardware_version": "1.0.0",
+    "bot_id": "bot_id",
+    "bot_location": " lat: 59.3481, lon: 172.3923 ",
+    "bot_software_version": "1.0.1",
+    "bot_status": "busy",
+    "problem_description": "Location tracking information not updating correctly in the app",
+    "problem_type": "Software",
+    "ticket_id": "220a6083-a851-43bb-8212-740c2485eb92",
+    "ticket_status": "OPEN"
     }
     ```
 
